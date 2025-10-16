@@ -1,77 +1,90 @@
-# 👋 Hi, I'm Nadeer Ansari  
+<!-- Profile Header -->
+<h1 align="center">Hi 👋, I'm Nadeer Ansari</h1>
+<h3 align="center">Building intelligent, scalable, and secure systems for impact 🚀</h3>
 
-**Tagline:**  
-*Building intelligent, scalable, and secure systems for impact.*  
+<p align="center">
+  <a href="https://nadeer-ansari.netlify.app/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/nadeer-ansari/">LinkedIn</a> •
+  <a href="https://github.com/Nadeer-Ansari">GitHub</a>
+</p>
 
 ---
 
-## 🚀 About Me  
-
-I’m a **Computer Engineer** passionate about designing secure, high-performance, and scalable systems.  
+### 🧑‍💻 About Me  
+I'm a **Computer Engineer** passionate about designing secure, high-performance, and scalable systems.  
 I specialize in **DevOps**, **Cloud**, **AI/ML**, and **Full-Stack Development** — building intelligent solutions that automate and enhance real-world processes.  
-I enjoy exploring technologies that merge automation, intelligence, and reliability in modern software systems.  
+I thrive on learning new technologies that merge **automation, intelligence, and reliability** in modern software systems.  
 
 ---
 
-## 🧠 Skills & Tooling  
+### 🧠 Skills & Tooling  
 
-- **Languages:** Java, Python, C, HTML, CSS, JavaScript  
-- **DevOps:** Docker, Kubernetes, AWS, CI/CD, Linux, Git/GitHub  
-- **Databases:** MySQL, MongoDB  
-- **Domains:** AI, Machine Learning, NLP, HPC, Business Intelligence  
-- **Tools:** VS Code, IntelliJ IDEA, Postman, Jenkins  
+#### 💻 Languages  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+#### 🧰 Libraries & Frameworks  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### ☁️ DevOps & Cloud Tools  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-## 🏆 Notable Projects  
+### 🏆 Notable Projects  
 
-### [Blockchain Based Decentralised Voting System](#)
+#### 🔗 Blockchain Based Decentralised Voting System
 A secure blockchain-based voting platform ensuring transparency, immutability, and decentralization.  
 **Tech Stack:** Solidity, Java, MySQL  
 
-### [Containerized Node & Mongo App (AWS ECR)](#)
-A containerized Node.js and MongoDB application deployed via Docker and AWS ECR.  
-**Tech Stack:** Node.js, Express, MongoDB, Docker, AWS  
+#### 🧩 Containerized Node & Mongo App (AWS ECR)
+Containerized Node.js and MongoDB app deployed with Docker on AWS ECR for scalability.  
+**Tech Stack:** Node.js, MongoDB, Docker, AWS  
 
-### [Auction Fraud Detection System](#)
-An intelligent fraud detection model developed using Java and ML-based predictive analytics.  
+#### 🎯 Auction Fraud Detection System
+Intelligent fraud detection system built with Java and ML models for proactive moderation.  
 **Tech Stack:** Java, JSP/Servlets, Machine Learning  
 
 ---
 
-## 🎓 Certifications  
+### 📊 GitHub Stats
 
-- DevOps Fundamentals *(in progress)* 
-- Linux Shell Scripting *(Udemy)*  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nadeer-Ansari&show_icons=true&theme=tokyonight&hide_border=true" alt="Nadeer's GitHub Stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nadeer-Ansari&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165">
+</p>
 
----
-
-## ⚽ Hobbies  
-
-- Cricket  
-- Tech Challenges  
-
----
-
-## 🌐 Personal Links  
-
-- **Portfolio:** [nadeer-ansari.netlify.app](https://nadeer-ansari.netlify.app/)  
-- **LinkedIn:** [linkedin.com/in/nadeer-ansari](https://www.linkedin.com/in/nadeer-ansari/)  
-- **GitHub:** [github.com/Nadeer-Ansari](https://github.com/Nadeer-Ansari)  
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Nadeer-Ansari&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="180">
+</p>
 
 ---
 
-## 💬 Quick Facts  
-
-- 🔭 I’m currently working on: *Cloud-based DevOps automation & scalable app deployment*  
-- 🌱 I’m currently learning: *Advanced Docker, Kubernetes, and MLOps*  
-- 👯 I’m looking to collaborate on: *Open-source AI and DevOps projects*  
-- 🤔 I’m looking for help with: *Optimizing large-scale ML models in cloud environments*  
-- 💬 Ask me about: *DevOps, Cloud, Java, or Scalable System Design*  
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/nadeer-ansari/) | [Portfolio](https://nadeer-ansari.netlify.app/)  
-- 😄 Pronouns: *He/Him*  
-- ⚡ Fun fact: *I love automating workflows that save hours of manual effort!*  
+### 🌐 Connect with Me  
+<p align="center">
+  <a href="https://nadeer-ansari.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/nadeer-ansari/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Nadeer-Ansari">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-*Thank you for visiting my profile!* ✨
+<h4 align="center">✨ Thank you for visiting my profile! ✨</h4>
