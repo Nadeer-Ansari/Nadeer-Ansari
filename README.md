@@ -43,19 +43,24 @@ I thrive on learning new technologies that merge **automation, intelligence, and
 
 ---
 
-### 🏆 Notable Projects  
+## 🏆 Notable Projects
 
-#### 🔗 Blockchain Based Decentralised Voting System
-A secure blockchain-based voting platform ensuring transparency, immutability, and decentralization.  
-**Tech Stack:** Solidity, Java, MySQL  
+| # | Project | Description | Tech Stack |
+|---|---------|-------------|------------|
+| 1 | 🔗 **Blockchain Voting System** | Secure blockchain-based voting platform ensuring transparency, immutability, and decentralization | Solidity, Java, MySQL |
+| 2 | 🧩 **Containerized Node App** | Node.js and MongoDB app containerized with Docker, deployed on AWS ECR for scalability | Node.js, MongoDB, Docker, AWS ECR |
+| 3 | 🎯 **Auction Fraud Detection** | Intelligent fraud detection system using ML models for proactive moderation | Java, JSP/Servlets, Machine Learning |
+| 4 | 🎬 **CineStack** | Modern movie discovery platform with dark/light mode, real-time search, and TMDB API integration | React, Redux Toolkit, React Router, Axios, Bootstrap |
 
-#### 🧩 Containerized Node & Mongo App (AWS ECR)
-Containerized Node.js and MongoDB app deployed with Docker on AWS ECR for scalability.  
-**Tech Stack:** Node.js, MongoDB, Docker, AWS  
+### 🎬 CineStack Highlights:
+- ✅ 1,500+ lines of React code
+- ✅ 1,000+ movies accessible via TMDB API
+- ✅ Deployed on Netlify & Vercel
+- ✅ 100% responsive across all devices
+- ✅ Handles regional API restrictions (VPN suggestions)
 
-#### 🎯 Auction Fraud Detection System
-Intelligent fraud detection system built with Java and ML models for proactive moderation.  
-**Tech Stack:** Java, JSP/Servlets, Machine Learning  
+🔗 **Live Demo:** https://cinescope-pro.vercel.app/
+🐙 **GitHub:** https://github.com/Nadeer-Ansari/CineStack
 
 ---
 
