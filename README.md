@@ -65,14 +65,27 @@ I'm a **Computer Engineering graduate** and **C-DAC PGCP-AC graduate** focused o
   <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
 </p>
 
+### 🟣 .NET & Microsoft Stack
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ASP.NET_Core-MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Entity_Framework_Core-8.0-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+</p>
+
 ## 🎨 Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-</p>
+  <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<p>
 
 ## 🗄️ Databases
 
@@ -128,6 +141,38 @@ A full-stack **residential society management platform** developed as a **5-memb
 - 🚀 **Live Application:** [smart-society-connect-frontend.onrender.com](https://smart-society-connect-frontend.onrender.com)
 - ⚙️ **Backend API:** [smart-society-connect-backend.onrender.com](https://smart-society-connect-backend.onrender.com)
 - 📘 **Swagger / OpenAPI:** [API Documentation](https://smart-society-connect-backend.onrender.com/swagger-ui/index.html)
+
+---
+
+## 🎓 University Admission Management System
+
+A role-based university admission management application developed for **N.A. University**, designed to manage the complete admission lifecycle from student application to fee verification and enrollment.
+
+**Tech Stack**
+
+`React 19` `TypeScript` `Vite` `Tailwind CSS` `ASP.NET Core 8 MVC` `C# 12` `EF Core 8` `SQL Server`
+
+### Key Features
+
+- 🎓 Student admission and registration workflow
+- 🔢 Unique application number generation
+- 📚 58 BE & ME engineering programs
+- 👨‍🎓 Student, Faculty, Accounts Officer & Admin portals
+- 💳 Full and partial fee-payment workflows
+- ✅ Accounts Officer payment verification
+- 🧾 Printable fee receipts
+- 👨‍🏫 Course-wise faculty and student allocation
+- 🛠️ Administrator course, fee and user management
+- 📋 Audit logs and academic-year management
+- 🔐 Aadhaar masking and sensitive-data handling demonstrations
+- 🌗 Responsive Light / Dark theme
+- 🧩 Interactive ASP.NET Core / C# solution explorer
+
+### 🌐 Live Demo
+
+🚀 **Live Application:** [N.A. University Admission Portal](https://uni-admission-portall.ai.studio)
+
+🔗 **Repository:** [University Admission Management System](https://github.com/Nadeer-Ansari/University-Admission-Management-System)
 
 ---
 
